@@ -60,6 +60,7 @@ Output summary:
 - Scheduling data comes from local fixtures only.
 - Draft proposals are separate from invite staging.
 - Invite creation uses a high-risk tool that requires approval.
+- Invite staging still assumes participant consent and explicit operator review before any calendar mutation.
 
 ## Evaluation approach
 
