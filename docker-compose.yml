@@ -1,0 +1,8 @@
+services:
+  calendar-meeting-scheduling-agent:
+    build:
+      context: .
+    ports:
+      - "8000:8000"
+    environment:
+      CALENDAR_MEETING_SCHEDULING_AGENT_ENVIRONMENT: container
